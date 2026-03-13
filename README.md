@@ -23,7 +23,7 @@ The project is entirely developed in **Python** (Jupyter Notebook) and relies on
 The data was collected from two main sources (spanning from 2021 to 2024) which were then merged and cleaned for analysis:
 * `acme_2021_2022.csv`
 * `acme_2023_2024.json`
-* 'ACME_Customers.csv'
+* `ACME_Customers.json`
 
 Key variables include transactional information (*Order Date, Ship Date*), geographical and customer data (*Region, Postal Code*), as well as key metrics like *Sales, Quantity, Discount, Profit*. An additional metric for *Marginal Profit* was also computed during the analysis.
 
